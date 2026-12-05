@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /whtsupplushub/
+Sitemap: https://caapcutmodapk.github.io/whtsupplushub/sitemap.xml
